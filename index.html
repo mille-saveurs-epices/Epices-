@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Liens de mes pages</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    body {
+      font-family: 'Tahoma', sans-serif;
+      background: url("https://i.ibb.co/84jvn3Ck/IMG-20251218-WA0004.jpg") no-repeat center center fixed;
+      background-size: contain;
+      background-color: #ffffff;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+      direction: ltr;
+      color: #ffffff;
+    }
+
+    h1 {
+      margin-top: 50px;
+      font-size: 28px;
+      font-weight: bold;
+      color: #ffffff;
+      text-shadow: 2px 2px 6px rgba(0,0,0,0.4);
+    }
+
+    .container {
+      margin-top: 40px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .link-card {
+      background: rgba(255, 255, 255, 0.9);
+      color: #000000;
+      width: 80%;
+      max-width: 350px;
+      padding: 15px;
+      border-radius: 15px;
+      box-shadow: 0px 4px 12px rgba(0,0,0,0.3);
+      text-decoration: none;
+      font-size: 18px;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      transition: transform 0.2s, background 0.3s;
+    }
+
+    .link-card i {
+      font-size: 22px;
+    }
+
+    .link-card:hover {
+      transform: scale(1.05);
+      background: #ffffff;
+    }
+
+    /* ألوان خاصة */
+    .facebook { color: #1877f2; }
+    .instagram { color: #e1306c; }
+    .tiktok { color: #000000; }
+    .location { color: #d9534f; }
+    .phone { color: #28a745; }
+  </style>
+</head>
+<body>
+  <h1>🌐 Liens de mes pages</h1>
+
+  <div class="container">
+    <a href="https://www.facebook.com/profile.php?id=61585435597358&mibextid=ZbWKwL" class="link-card" target="_blank">
+      <i class="fab fa-facebook facebook"></i> Facebook
+    </a>
+    <a href="https://www.instagram.com/mille_saveurs_epices?igsh=c3BvZHExdWx2MmNl" class="link-card" target="_blank">
+      <i class="fab fa-instagram instagram"></i> Instagram
+    </a>
+    <a href="https://www.tiktok.com/@mille.saveurs.epi?_r=1&_t=ZS-92YNF05O2Y1" class="link-card" target="_blank">
+      <i class="fab fa-tiktok tiktok"></i> TikTok
+    </a>
+    <a href="https://maps.app.goo.gl/CHq5FpmetCpTSFAu5" class="link-card" target="_blank">
+      <i class="fas fa-map-marker-alt location"></i> Localisation
+    </a>
+    <a href="tel:0558923521" class="link-card">
+      <i class="fas fa-phone phone"></i> 0558923521
+    </a>
+  </div>
+</body>
+</html>
